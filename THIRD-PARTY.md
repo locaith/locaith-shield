@@ -5,6 +5,10 @@ Locaith Shield dùng các phần mềm và dữ liệu dưới đây. Cảm ơn 
 - **Luật YARA của ReversingLabs**, MIT, © 2020 ReversingLabs, https://github.com/reversinglabs/reversinglabs-yara-rules
 - **Be Vietnam Pro**, SIL Open Font License 1.1
 - **Gowun Batang** (dùng cho tiêu đề), SIL Open Font License 1.1
+- **Phosphor Icons** (biểu tượng trong giao diện), MIT, © Phosphor Icons, https://phosphoricons.com
+- **Lobe Icons** (hình vẽ logo các hãng AI), MIT, © LobeHub, https://github.com/lobehub/lobe-icons
+
+Tên và logo của Claude, ChatGPT, Gemini, Grok, DeepSeek, Mistral, Qwen, Kimi, GLM, OpenRouter, Groq, Ollama, LM Studio, Gemma, Meta, MiniMax, Microsoft, NVIDIA và Hugging Face thuộc về chủ sở hữu của chúng. Shield chỉ dùng để người dùng nhận ra AI của mình; các hãng này không bảo trợ và không liên quan tới Shield. / Names and logos of AI providers belong to their owners and are shown only so that you can recognise your AI. These companies do not sponsor or endorse Locaith Shield.
 
 ## MIT OR Apache-2.0
 
@@ -70,21 +74,13 @@ hyper-rustls 0.27.11, rustls 0.23.49, rustls-native-certs 0.8.5
 
 miniz_oxide 0.8.9, miniz_oxide 0.9.1
 
-## Unlicense/MIT
-
-same-file 1.0.6, walkdir 2.5.1
-
-## BSD-3-Clause OR Apache-2.0
-
-moxcms 0.8.2, pxfm 0.2.2
-
 ## CDLA-Permissive-2.0
 
 webpki-root-certs 1.0.12, webpki-roots 1.0.12
 
-## BSD-3-Clause OR MIT OR Apache-2.0
+## MIT OR Apache-2.0 OR LGPL-2.1-or-later
 
-num_enum 0.7.6, num_enum_derive 0.7.6
+r-efi 5.3.0, r-efi 7.2.0
 
 ## MIT OR Apache-2.0 OR Zlib
 
@@ -98,62 +94,70 @@ foldhash 0.2.0, zlib-rs 0.6.10
 
 constant_time_eq 0.6.2, dunce 1.0.5
 
-## MIT OR Apache-2.0 OR LGPL-2.1-or-later
+## BSD-3-Clause OR MIT OR Apache-2.0
 
-r-efi 5.3.0, r-efi 7.2.0
+num_enum 0.7.6, num_enum_derive 0.7.6
 
-## CC0-1.0
+## Unlicense/MIT
 
-notify 9.0.1
+same-file 1.0.6, walkdir 2.5.1
 
-## ISC AND (Apache-2.0 OR ISC)
+## BSD-3-Clause OR Apache-2.0
 
-aws-lc-rs 1.20.0
-
-## BSL-1.0
-
-xxhash-rust 0.8.21
-
-## Apache-2.0 / MIT
-
-fnv 1.0.7
-
-## MIT OR Apache-2.0 OR BSD-1-Clause
-
-fiat-crypto 0.3.0
-
-## ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)
-
-aws-lc-sys 0.48.0
-
-## (MIT OR Apache-2.0) AND Unicode-3.0
-
-unicode-ident 1.0.27
-
-## BSD-3-Clause AND MIT
-
-brotli 9.1.6
-
-## BSD-2-Clause OR MIT OR Apache-2.0
-
-mach2 0.6.0
-
-## 0BSD OR MIT OR Apache-2.0
-
-adler2 2.0.1
-
-## Apache-2.0 AND ISC
-
-ring 0.17.14
+moxcms 0.8.2, pxfm 0.2.2
 
 ## BSD-3-Clause/MIT
 
 brotli-decompressor 6.4.2
 
-## Apache-2.0 AND MIT
+## ISC AND (Apache-2.0 OR ISC)
 
-dpi 0.1.2
+aws-lc-rs 1.20.0
+
+## Apache-2.0 AND ISC
+
+ring 0.17.14
+
+## MIT OR Apache-2.0 OR BSD-1-Clause
+
+fiat-crypto 0.3.0
 
 ## CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception
 
 blake3 1.8.9
+
+## (MIT OR Apache-2.0) AND Unicode-3.0
+
+unicode-ident 1.0.27
+
+## Apache-2.0 AND MIT
+
+dpi 0.1.2
+
+## BSL-1.0
+
+xxhash-rust 0.8.21
+
+## BSD-3-Clause AND MIT
+
+brotli 9.1.6
+
+## 0BSD OR MIT OR Apache-2.0
+
+adler2 2.0.1
+
+## ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)
+
+aws-lc-sys 0.48.0
+
+## BSD-2-Clause OR MIT OR Apache-2.0
+
+mach2 0.6.0
+
+## Apache-2.0 / MIT
+
+fnv 1.0.7
+
+## CC0-1.0
+
+notify 9.0.1

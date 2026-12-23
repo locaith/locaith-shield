@@ -19,6 +19,12 @@ Shield đứng cạnh Microsoft Defender và để mắt tới *hành vi*: chư�
 - **Tệp hỏng âm thầm.** Sổ dữ liệu phát hiện tệp bị hỏng do ổ đĩa sắp chết hoặc mất điện, trước khi anh/chị cần tới chúng.
 - **Hậu lượng tử.** Khu cách ly và giấy phép dùng ML-KEM-768 và ML-DSA-65 kết hợp mật mã cổ điển. Có trang kiểm xem SSH, trình duyệt, VPN và trang web anh/chị dùng đã sẵn sàng chưa.
 
+| Tệp chạy qua cổng soi | Vì sao Shield ra tay |
+|---|---|
+| ![Quét](screenshots/vi-quet.webp) | ![Sự cố](screenshots/vi-3-su-co.png) |
+| **Chọn AI, hoặc bỏ qua** | **Khám sức khỏe máy** |
+| ![Chọn AI](screenshots/vi-6-chon-ai.png) | ![Sức khỏe máy](screenshots/vi-4-suc-khoe.png) |
+
 **Số đo của chính bản này** (Windows 11, tháng 12/2026)
 
 | Phép thử | Kết quả |
@@ -27,7 +33,7 @@ Shield đứng cạnh Microsoft Defender và để mắt tới *hành vi*: chư�
 | Cùng lúc có phần mềm lành ghi đĩa ầm ầm | Phần mềm lành vẫn chạy, đúng thủ phạm bị bắt |
 | Hai tiến trình cùng mã hoá, mỗi giây 50 tài liệu | Bắt cả hai, mất chừng 25 đến 60 trên 800 tệp |
 | Quét 20.720 tệp sạch của Windows và các phần mềm thật trên một máy đang dùng | Không báo nhầm tệp nào |
-| Đứng canh khi máy rảnh | Khoảng 0,3 % CPU và 90 MB bộ nhớ (máy 12 luồng CPU, 660 tiến trình đang mở) |
+| Đứng canh khi máy rảnh | Khoảng 0,4 % CPU và 70 MB bộ nhớ (máy 12 luồng CPU, 680 tiến trình đang mở) |
 | AI điều tra 18 vụ lưng chừng: qwen3.5:4b (3,4 GB, chạy trên máy) | Đúng 17, không sai nguy hiểm vụ nào |
 | Cũng 18 vụ đó: qwen3.5:0.8b | Thả nhầm 9 mã độc, nên Shield không cho AI này quyết |
 
@@ -69,6 +75,12 @@ Shield stands next to Microsoft Defender and watches *behaviour*: programs that 
 - **Silent file damage.** The data ledger notices files corrupted by a dying drive or a power cut before you need them.
 - **Post-quantum.** Quarantine and licences use ML-KEM-768 and ML-DSA-65 combined with classical cryptography. A check-up page shows whether your SSH, browsers, VPN and websites are ready.
 
+| Files pass through the gate | Why Shield stepped in |
+|---|---|
+| ![Scan](screenshots/en-quet.webp) | ![Incident](screenshots/en-3-su-co.png) |
+| **Choose an AI, or skip it** | **Computer health** |
+| ![Choose an AI](screenshots/en-6-chon-ai.png) | ![Health](screenshots/en-4-suc-khoe.png) |
+
 **Measured on this release** (Windows 11, December 2026)
 
 | Test | Result |
@@ -77,7 +89,7 @@ Shield stands next to Microsoft Defender and watches *behaviour*: programs that 
 | The same, with innocent programs writing heavily | The innocent programs kept running; the right one was caught |
 | Two processes encrypting together, 50 documents per second | Both caught, about 25 to 60 of 800 files lost |
 | 20,720 clean files from Windows and real programs on a computer in daily use | No false alarms |
-| On watch while the computer is idle | About 0.3% CPU and 90 MB of memory (12 CPU threads, 660 processes running) |
+| On watch while the computer is idle | About 0.4% CPU and 70 MB of memory (12 CPU threads, 680 processes running) |
 | AI analyst on 18 uncertain cases: qwen3.5:4b (3.4 GB, on this computer) | 17 right, no dangerous mistakes |
 | The same 18 cases: qwen3.5:0.8b | Released 9 malware samples, so Shield does not let it decide |
 
